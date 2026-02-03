@@ -6,7 +6,7 @@
     <style>
       :host {
         display: block;
-          padding: 1em;
+        padding: 1em;
         background: rgba(255, 255, 255, 0.5);
         margin: 1em;
         border: rgba(0, 0, 0, 0.3);
@@ -14,7 +14,10 @@
         border-style: solid;
         font-family: 'Inconsolata', sans-serif;
         z-index: 10;
-        }
+        box-sizing: border-box;
+        width: calc(100vw - 32px);
+        max-width: 320px;
+      }
       h1 {
         font-size: 20px;
         margin: 0;
@@ -23,6 +26,18 @@
       .config {
         font-size: 14px;
         margin-top: 0.5em;
+      }
+
+      @media (max-width: 600px) {
+        :host {
+          margin: 0.75em;
+          padding: 0.75em;
+        }
+
+        h1 {
+          font-size: 18px;
+          margin-bottom: 12px;
+        }
       }
     </style>
     <h1>Spectrogram Controls</h1>

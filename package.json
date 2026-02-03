@@ -1,0 +1,25 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "A live-input spectrogram written using [Polymer][polymer] using the [Web Audio API][wapi].",
+  "main": "g-spectrogram-controls.js",
+  "scripts": {
+    "test": "playwright test",
+    "screenshots:before": "node scripts/capture-screenshots.js before",
+    "screenshots:after": "node scripts/capture-screenshots.js after"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pRizz/spectrogram.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pRizz/spectrogram/issues"
+  },
+  "homepage": "https://github.com/pRizz/spectrogram#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.1"
+  }
+}
